@@ -698,4 +698,40 @@ h2.section-gradient::after {
   .blocks h2.section-gradient .section-number { font-size: 33px !important; }
 }
 </style>
+<style id="cc-section-spacing-refinement">
+.blocks > .popular-solutions:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.blocks > .popular-solutions + h2.section-gradient {
+  margin-top: 32px;
+}
+.blocks .comparison > h2.section-gradient {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr) 3.25rem;
+  justify-content: stretch;
+}
+.blocks .comparison > h2.section-gradient .section-number {
+  justify-self: start;
+}
+.blocks .comparison > h2.section-gradient .heading-copy {
+  margin-inline: 0;
+  text-align: center;
+}
+.blocks > #apartment-faq {
+  border-top: 1px solid var(--rule);
+  padding-top: 16px;
+}
+.blocks > #apartment-contacts {
+  margin-top: 16px;
+}
+@media (max-width: 650px) {
+  .blocks > .popular-solutions + h2.section-gradient { margin-top: 24px; }
+  .blocks .comparison > h2.section-gradient {
+    grid-template-columns: 2.4rem minmax(0, 1fr) 2.4rem;
+  }
+  .blocks > #apartment-faq { padding-top: 12px; }
+  .blocks > #apartment-contacts { margin-top: 12px; }
+}
+</style>
 </html>
