@@ -77,6 +77,23 @@ footer { height:42px; }
 @media(max-width:780px) {
   .house-cases,.planning-steps { grid-template-columns:1fr; }
 }
+
+.house-case { display:flex; flex-direction:column; }
+.house-cases .case-area {
+  align-self:flex-start; margin:0 0 15px; padding:4px 9px;
+  border:1px solid var(--line); border-radius:4px; color:var(--text); font-size:14px;
+}
+.house-cases .case-system { margin-top:7px; }
+.house-cases .case-equipment { margin:16px 0 19px; }
+.case-benefits {
+  margin-top:auto; padding:13px 15px; border-radius:6px; border:1px solid var(--line); background:var(--bg);
+}
+.case-benefits h4 { margin:0 0 6px; font-size:15px; }
+.case-benefits ul { margin:0; padding-left:16px; }
+.case-benefits li { padding:7px 0; font-size:14px; }
+.case-benefits li + li { border-top:1px solid var(--line); }
+.case-benefits li::marker { color:var(--amber); }
+.case-note { margin-top:16px; color:var(--soft); font-size:14px; }
 </style></head>
 <body>
 <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
@@ -102,10 +119,38 @@ footer { height:42px; }
 <section class="content-section" aria-labelledby="cases-title">
 <div class="section-title"><h2 id="cases-title">Популярные кейсы для частного дома</h2><span aria-hidden="true">01</span></div>
 <div class="house-cases">
-<article><h3>Дом с отдельными спальнями</h3><p class="case-system">Рекуперация + мульти-сплит-система</p><p>Единая вентиляционная установка подаёт свежий воздух в жилые комнаты. Настенные кондиционеры позволяют включать охлаждение в отдельных помещениях.</p></article>
-<article><h3>Дом с панорамным остеклением</h3><p class="case-system">Рекуперация + зональное канальное кондиционирование</p><p>Для гостиной и спален рассчитываем охлаждение отдельно. Трассы и места для решёток согласовываем с архитектурой потолков.</p></article>
-<article><h3>Дом с несколькими этажами и разными зонами</h3><p class="case-system">Рекуперация + VRF + увлажнение по проекту</p><p>Подбираем охлаждение для разных помещений и типов внутренних блоков. Если требуется контроль влажности, предусматриваем увлажнение и согласовываем управление системами.</p></article>
+<article class="house-case">
+  <p class="case-area">Для домов 200–300 м²</p>
+  <h3>Вентиляция с рекуперацией</h3>
+  <p class="case-system">+ Мульти-сплит-система</p>
+  <p class="case-equipment">Приточно-вытяжная установка с рекуператором и мульти-сплит-система с настенными внутренними блоками.</p>
+  <div class="case-benefits">
+    <h4>Преимущества</h4>
+    <ul><li>Постоянный воздухообмен при закрытых окнах</li><li>Часть тепла вытяжного воздуха возвращается в приток</li><li>Один наружный блок обслуживает несколько комнат</li></ul>
+  </div>
+</article>
+<article class="house-case">
+  <p class="case-area">Для домов 300–450 м²</p>
+  <h3>Вентиляция с рекуперацией</h3>
+  <p class="case-system">+ Канальное кондиционирование по зонам</p>
+  <p class="case-equipment">Приточно-вытяжная установка с рекуператором и канальные кондиционеры. Гостиную с большим остеклением и спальни можно выделить в отдельные зоны охлаждения.</p>
+  <div class="case-benefits">
+    <h4>Преимущества</h4>
+    <ul><li>Охлаждение подбирается под нагрузку каждой зоны</li><li>Внутренние блоки скрыты за потолком</li><li>Расположение решёток заранее согласовывается с интерьером</li></ul>
+  </div>
+</article>
+<article class="house-case">
+  <p class="case-area">Для домов от 450 м²</p>
+  <h3>Вентиляция с рекуперацией</h3>
+  <p class="case-system">+ VRF-система и увлажнение</p>
+  <p class="case-equipment">Одна или несколько приточно-вытяжных установок с рекуперацией, VRF-система с внутренними блоками нужного типа и увлажнение по проекту.</p>
+  <div class="case-benefits">
+    <h4>Преимущества</h4>
+    <ul><li>На разных этажах можно сочетать настенные и канальные блоки</li><li>Разветвлённые трассы позволяют разместить блоки в разных частях дома</li><li>Увлажнение можно предусмотреть для нужных помещений</li></ul>
+  </div>
+</article>
 </div>
+<p class="case-note">Площадь — ориентир. Состав системы уточняем по планировке, остеклению и тому, как используются помещения.</p>
 </section>
 <section class="content-section" aria-labelledby="problems-title">
 <div class="section-title"><h2 id="problems-title">Какие задачи решаем</h2><span aria-hidden="true">02</span></div>
