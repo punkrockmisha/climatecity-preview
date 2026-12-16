@@ -138,6 +138,13 @@
 </section>
 <section id="apartment-faq" class="apartment-end-section apartment-faq" aria-labelledby="apartment-faq-title">
   <h2 id="apartment-faq-title" class="section-gradient section-gradient-from-left"><span class="section-number" aria-hidden="true">06</span><span>FAQ</span></h2>
+  <div class="cc-apartment-faq-list">
+    <details><summary>Зачем нужна вентиляция, если в квартире уже есть кондиционер?</summary><p>Обычный кондиционер охлаждает воздух, который уже есть в комнате. За подачу свежего воздуха отвечает вентиляция. Если система приточно-вытяжная, она ещё и удаляет отработанный воздух. Так можно поддерживать комфортную температуру и дышать свежим воздухом при закрытых окнах.</p></details>
+    <details><summary>Когда лучше заняться вентиляцией и кондиционированием?</summary><p>Как только определились с планировкой, лучше до чистовой отделки. Тогда можно заранее решить, где разместить оборудование, как провести воздуховоды и куда поставить решётки, чтобы они вписались в интерьер. Если ремонт уже закончен, посмотрим, что можно установить с минимальным вмешательством в отделку.</p></details>
+    <details><summary>Насколько придётся опустить потолок?</summary><p>Это зависит от оборудования и того, где пройдут воздуховоды. Иногда достаточно опустить потолок только в коридоре или над встроенными шкафами. В проекте покажем, где именно это понадобится и сколько сантиметров займёт система.</p></details>
+    <details><summary>Сколько стоит система и когда будет известна точная цена?</summary><p>Стоимость рассчитываем индивидуально с учётом ваших потребностей и архитектурных особенностей квартиры. Цены, указанные выше, дают представление о том, с какой суммы начинаются типовые решения. Точную смету подготовим после изучения объекта и разработки проекта.</p></details>
+    <details><summary>Как обслуживать систему после монтажа?</summary><p>После запуска покажем, как управлять системой, где находятся фильтры и как часто их нужно проверять. Периодичность обслуживания зависит от оборудования и того, как вы им пользуетесь. Если понадобится, мы можем взять обслуживание на себя.</p></details>
+  </div>
 </section>
 <section id="apartment-contacts" class="apartment-end-section" aria-labelledby="apartment-contacts-title">
   <h2 id="apartment-contacts-title" class="section-gradient"><span>Контакты</span><span class="section-number" aria-hidden="true">07</span></h2>
@@ -563,4 +570,14 @@ h2.section-gradient::after {
  .equipment-brand-logos img { max-width:135px; height:34px; }
  .equipment-brand-logos > li { height:42px; }
 }
+</style>
+
+<style id="cc-faq-content-style">
+.cc-apartment-faq-list {border-block:1px solid var(--rule,#dce0e3)}
+.cc-apartment-faq-list details+details {border-top:1px solid var(--rule,#dce0e3)}
+.cc-apartment-faq-list summary {display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;padding:17px 0;cursor:pointer;font-size:clamp(16px,2.1vw,20px);line-height:1.35;font-weight:700;color:inherit}
+.cc-apartment-faq-list summary::-webkit-details-marker {display:none}
+.cc-apartment-faq-list summary::after {content:"+";color:var(--accent,currentColor);flex:none;font-weight:400}
+.cc-apartment-faq-list details[open] summary::after {content:"−"}
+.cc-apartment-faq-list p {max-width:76ch;padding:0 20px 18px 0;margin:0;font-size:15px;line-height:1.6;color:var(--muted,inherit)}
 </style>
