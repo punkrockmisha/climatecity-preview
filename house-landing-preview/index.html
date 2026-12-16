@@ -168,6 +168,54 @@ footer { height:42px; }
   .cc-landing-top__phone,.cc-landing-top__messengers { justify-self:end; }
   .cc-landing-top__messengers { order:2; }
 }
+
+.house-problem-grid {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-template-rows:auto 1fr auto;
+  gap:0 16px;
+}
+.house-problem-card {
+  display:grid;
+  grid-row:span 3;
+  grid-template-rows:subgrid;
+  min-width:0;
+  overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--panel);
+}
+.house-problem-card h3 {
+  padding:19px 18px 0;
+  font-size:clamp(20px,2vw,24px);
+  line-height:1.16;
+  letter-spacing:-.02em;
+}
+.house-problem-card p {
+  padding:11px 18px 20px;
+  color:var(--soft);
+  font-size:16px;
+  line-height:1.5;
+}
+.house-problem-card img {
+  width:100%;
+  height:auto;
+  aspect-ratio:14 / 9;
+  align-self:end;
+  display:block;
+  object-fit:cover;
+  filter:saturate(.64);
+  border-top:1px solid var(--line);
+  background:#e9ecef;
+}
+@media (max-width:980px) {
+  .house-problem-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .house-problem-card:nth-child(n+3) { margin-top:16px; }
+}
+@media (max-width:560px) {
+  .house-problem-grid { grid-template-columns:minmax(0,1fr); }
+  .house-problem-card:nth-child(n+2) { margin-top:12px; }
+}
 </style></head>
 <body>
 <header class="wrap top" aria-label="ClimateCity">
@@ -240,12 +288,28 @@ footer { height:42px; }
 <p class="case-note">Площадь — ориентир. Состав системы уточняем по планировке, остеклению и тому, как используются помещения.</p>
 </section>
 <section class="content-section" aria-labelledby="problems-title">
-<div class="section-title"><h2 id="problems-title">Какие задачи решаем</h2><span aria-hidden="true">02</span></div>
-<div class="house-problems">
-<article class="service"><h3>Душно в спальнях при закрытых окнах</h3><p>Рассчитываем приток по числу людей и режиму использования комнат. Закладываем вытяжку, чтобы воздух в доме обновлялся.</p></article>
-<article class="service"><h3>Гостиная перегревается на солнце</h3><p>Учитываем остекление и ориентацию дома. Подбираем охлаждение для гостиной отдельно от спален.</p></article>
-<article class="service"><h3>В санузлах и постирочной задерживается влага</h3><p>Предусматриваем вытяжку в этих помещениях и согласовываем её работу с притоком в жилых зонах.</p></article>
-<article class="service"><h3>Оборудование занимает место, которое уже запланировали под другое</h3><p>Заранее выделяем техническое помещение, место для шахт и доступ к оборудованию. Согласовываем, где воздуховоды пройдут без конфликта с балками и потолками.</p></article>
+<div class="section-title"><h2 id="problems-title">Комфорт в доме начинается с воздуха</h2><span aria-hidden="true">02</span></div>
+<div class="house-problem-grid">
+<article class="house-problem-card">
+  <h3>Запотевают окна</h3>
+  <p>На стекле, охлаждённом ниже точки росы, образуется конденсат. Если это происходит регулярно, вода стекает на подоконник, откосы сыреют, а отделка может пострадать.</p>
+  <img src="https://climatecity.pro/img/cms/center_cropped_3.jpg" alt="Капли конденсата на стекле" width="560" height="360" loading="lazy">
+</article>
+<article class="house-problem-card">
+  <h3>Появляется плесень</h3>
+  <p>Плесневые грибки могут проникать в пористую отделку, и тогда их трудно удалить. Пока поверхности остаются сырыми, плесень может распространяться или появляться снова.</p>
+  <img src="https://climatecity.pro/img/cms/center_cropped_1.jpg" alt="Следы плесени в углу помещения" width="560" height="360" loading="lazy">
+</article>
+<article class="house-problem-card">
+  <h3>Сухой воздух</h3>
+  <p>Зимой относительная влажность в доме может снижаться. Сухой воздух может раздражать слизистые носа и горла и вызывать дискомфорт, особенно после пробуждения.</p>
+  <img src="https://climatecity.pro/img/cms/center_cropped_2.jpg" alt="Женщина в комнате" width="560" height="360" loading="lazy">
+</article>
+<article class="house-problem-card">
+  <h3>Теплопотери при проветривании</h3>
+  <p>Зимой через открытые окна уходит тепло, а холодный воздух с улицы приходится нагревать. Чем дольше длится проветривание, тем больше энергии тратится на отопление дома.</p>
+  <img src="https://www.berghaus-schroecken.at/files/berghaus-schroecken/bilder/bergwelt/winter/blick-aus-dem-fenster-winter.jpg" alt="Открытое окно с видом на зимний лес" width="560" height="360" loading="lazy">
+</article>
 </div>
 </section>
 <section class="content-section" aria-labelledby="planning-title">
