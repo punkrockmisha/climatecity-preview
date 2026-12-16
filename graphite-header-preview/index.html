@@ -52,7 +52,17 @@
 
 .popular-solutions{margin-top:48px;padding-top:40px;border-top:1px solid #e1e3e6}.popular-solutions>h2{display:flex;justify-content:space-between;align-items:baseline;gap:28px;text-align:left}.solution-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:'copy photo';gap:64px;align-items:center;padding:32px 0}.solution-row+.solution-row{border-top:1px solid #e8e9eb;margin-top:18px;padding-top:48px}.solution-row:nth-child(odd){grid-template-areas:'photo copy'}.solution-copy{grid-area:copy}.solution-copy h3{font-size:25px;font-weight:700;line-height:1.3;letter-spacing:-.5px;margin:0 0 22px}.solution-copy h3 span{display:block;font-size:21px;line-height:1.4;font-weight:600;letter-spacing:-.25px;color:#696f76;margin-top:7px}.solution-copy>p{font-size:15px;line-height:1.75;margin:0 0 24px;text-wrap:pretty}.solution-copy ul{list-style:none;margin:0;padding:0}.solution-copy li{position:relative;padding:10px 0 10px 19px;font-size:14px;line-height:1.55;border-top:1px solid #edf0f2;text-wrap:pretty}.solution-copy li:before{content:'';position:absolute;width:4px;height:4px;left:0;top:20px;background:#8c0a2b;border-radius:50%}.solution-image{grid-area:photo;display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center;border-radius:12px}.solution-row[data-solution="03"] .solution-image{object-position:center bottom}
 @media(max-width:650px){.popular-solutions{margin-top:32px;padding-top:28px}.popular-solutions>h2{align-items:flex-start;gap:18px}.solution-row,.solution-row:nth-child(odd){display:flex;flex-direction:column;align-items:stretch;gap:0;padding:10px 0 28px}.solution-row+.solution-row{margin-top:0;padding-top:28px}.solution-copy{display:contents}.solution-copy h3{order:0;font-size:21px;line-height:1.35;margin:0 0 19px;letter-spacing:-.4px}.solution-copy h3 span{font-size:17px;margin-top:6px;line-height:1.45}.solution-image{order:1;border-radius:10px;margin-bottom:20px}.solution-copy>p{order:2;font-size:13px;line-height:1.65;margin-bottom:18px}.solution-copy ul{order:3}.solution-copy li{font-size:12.5px;line-height:1.55;padding:10px 0 10px 17px}.solution-copy li:before{top:18px}}
-</style><header class="cc-landing-top" aria-label="ClimateCity">
+</style><svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <filter id="cc-logo-remove-white" color-interpolation-filters="sRGB">
+    <feColorMatrix in="SourceGraphic" type="matrix"
+      values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -0.2126 -0.7152 -0.0722 0 1"/>
+    <feComponentTransfer result="logo-mask">
+      <feFuncA type="linear" slope="7" intercept="-0.07"/>
+    </feComponentTransfer>
+    <feComposite in="SourceGraphic" in2="logo-mask" operator="in"/>
+  </filter>
+</svg>
+<header class="cc-landing-top" aria-label="ClimateCity">
   <div class="cc-landing-top__inner">
     <img class="cc-landing-top__logo" src="https://climatecity.pro/img/logo-1646515913.jpg" width="300" height="55" alt="ClimateCity">
     <div class="cc-landing-top__contacts">
@@ -601,8 +611,7 @@ h2.section-gradient::after {
   display: block;
   width: clamp(138px, 17vw, 190px);
   height: auto;
-  filter: invert(1) hue-rotate(180deg);
-  mix-blend-mode: screen;
+  filter: url(#cc-logo-remove-white);
 }
 .cc-landing-top__inner a {
   color: #f7f7f7;
