@@ -54,8 +54,15 @@
 @media(max-width:650px){.popular-solutions{margin-top:32px;padding-top:28px}.popular-solutions>h2{align-items:flex-start;gap:18px}.solution-row,.solution-row:nth-child(odd){display:flex;flex-direction:column;align-items:stretch;gap:0;padding:10px 0 28px}.solution-row+.solution-row{margin-top:0;padding-top:28px}.solution-copy{display:contents}.solution-copy h3{order:0;font-size:21px;line-height:1.35;margin:0 0 19px;letter-spacing:-.4px}.solution-copy h3 span{font-size:17px;margin-top:6px;line-height:1.45}.solution-image{order:1;border-radius:10px;margin-bottom:20px}.solution-copy>p{order:2;font-size:13px;line-height:1.65;margin-bottom:18px}.solution-copy ul{order:3}.solution-copy li{font-size:12.5px;line-height:1.55;padding:10px 0 10px 17px}.solution-copy li:before{top:18px}}
 </style><header class="cc-landing-top" aria-label="ClimateCity">
   <div class="cc-landing-top__inner">
-    <img src="https://climatecity.pro/img/logo-1646515913.jpg" width="176" height="42" alt="ClimateCity">
-    <a href="tel:+74956665646">+7 (495) 666-56-46</a>
+    <img class="cc-landing-top__logo" src="https://climatecity.pro/img/logo-1646515913.jpg" width="300" height="55" alt="ClimateCity">
+    <div class="cc-landing-top__contacts">
+      <a class="cc-landing-top__address" href="https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A0%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%20%D0%B4.%2016%D0%BA3" target="_blank" rel="noopener">Москва, Ратная ул., 16к3</a>
+      <a class="cc-landing-top__phone" href="tel:+74956665646">+7 (495) 666-56-46</a>
+      <div class="cc-landing-top__messengers">
+        <a href="https://t.me/+79255063526" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram"><img src="https://climatecity.pro/img/tg-bl.svg" width="19" height="19" alt=""></a>
+        <a href="https://max.ru/u/f9LHodD0cOIRBIi4QownLeiqxQLrCFQw4GeMcaf7gTtz4Sf8Hdt9xBDxQQU" target="_blank" rel="noopener" aria-label="Написать в MAX" title="MAX"><img src="https://climatecity.pro/img/max_b.svg" width="19" height="19" alt=""></a>
+      </div>
+    </div>
   </div>
 </header>
 <section class="cc-apartment-hero" aria-labelledby="cc-apartment-title">
@@ -590,13 +597,12 @@ h2.section-gradient::after {
   align-items: center;
   gap: 12px;
 }
-.cc-landing-top__inner img {
+.cc-landing-top__logo {
   display: block;
-  width: clamp(124px, 17vw, 176px);
+  width: clamp(138px, 17vw, 190px);
   height: auto;
-  padding: 5px 8px;
-  background: white;
-  border-radius: 5px;
+  filter: invert(1) hue-rotate(180deg);
+  mix-blend-mode: screen;
 }
 .cc-landing-top__inner a {
   color: #f7f7f7;
@@ -605,6 +611,31 @@ h2.section-gradient::after {
   text-decoration: none;
 }
 .cc-landing-top__inner a:hover { color: #eaa760; }
+.cc-landing-top__contacts, .cc-landing-top__messengers { display: flex; align-items: center; gap: 20px; }
+.cc-landing-top__inner .cc-landing-top__address { font-size: 14px; font-weight: 400; color: #d9dee1; }
+.cc-landing-top__messengers { gap: 8px; }
+.cc-landing-top__messengers a {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #495157;
+  border-radius: 50%;
+}
+.cc-landing-top__messengers a:hover { border-color: #eaa760; }
+.cc-landing-top__messengers img { display: block; filter: invert(1); object-fit: contain; }
+@media (max-width: 720px) {
+  .cc-landing-top__inner { flex-wrap: wrap; padding-block: 14px 12px; }
+  .cc-landing-top__contacts { flex: 1; justify-content: flex-end; gap: 10px 12px; flex-wrap: wrap; }
+  .cc-landing-top__address { order: 1; }
+}
+@media (max-width: 520px) {
+  .cc-landing-top__contacts { display: contents; }
+  .cc-landing-top__inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+  .cc-landing-top__phone { justify-self: end; }
+  .cc-landing-top__messengers { order: 2; justify-self: end; }
+  .cc-landing-top__inner .cc-landing-top__address { white-space: normal; font-size: 13px; }
+}
 .cc-apartment-hero { margin-top: 0; }
 @media (max-width: 650px) {
   .cc-landing-top__inner { min-height: 66px; }
