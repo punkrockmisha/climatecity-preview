@@ -101,11 +101,87 @@ footer { height:42px; }
 .house-cases .case-equipment p { margin:0; }
 .house-cases .case-equipment p + p { margin-top:10px; }
 .house-cases .case-equipment strong { color:var(--text); }
+
+/* White theme with the typography, spacing and accents of the apartment landing. */
+.wrap { width:min(1180px,calc(100% - 60px)); }
+.top { min-height:78px; border-bottom:0; }
+.logo { width:clamp(138px,17vw,190px); }
+.cc-landing-top__inner,.cc-landing-top__contacts,.cc-landing-top__messengers { display:flex; align-items:center; }
+.cc-landing-top__inner { width:100%; justify-content:space-between; gap:12px; }
+.cc-landing-top__contacts { gap:20px; }
+.cc-landing-top__address { font-size:14px; color:var(--soft); }
+.cc-landing-top__phone { font-size:clamp(14px,2vw,19px); }
+.cc-landing-top__messengers { gap:8px; }
+.cc-landing-top__messengers a {
+  display:grid; place-items:center; width:40px; height:40px;
+  border:1px solid var(--line); border-radius:50%;
+}
+.top a:hover { color:var(--amber); }
+.cc-landing-top__messengers a:hover { border-color:var(--amber); }
+.hero { margin-top:0; }
+.content-section { margin-top:36px; }
+.section-title {
+  --gradient-direction:to left;
+  border:0;
+  padding-bottom:12px;
+  margin-bottom:24px;
+  position:relative;
+}
+.section-title::after {
+  content:""; position:absolute; inset:auto 0 0; height:2px; border-radius:2px;
+  background:linear-gradient(var(--gradient-direction),#eaa760,var(--line) 75%);
+}
+.content-section:nth-of-type(odd) .section-title {
+  flex-direction:row-reverse;
+  --gradient-direction:to right;
+  text-align:right;
+}
+.section-title h2 { font-size:clamp(27px,3vw,36px); }
+.section-title span {
+  font-size:44px; font-weight:700; font-variant-numeric:tabular-nums;
+  letter-spacing:-.04em;
+}
+.house-cases article,.planning-lead { border-radius:12px; }
+.house-cases h3 { font-size:clamp(20px,2.1vw,24px); color:var(--amber); }
+.house-cases .case-area { border-color:#eaded2; background:#f6eee7; }
+.house-cases .case-system { color:var(--text); }
+.case-benefits { border-radius:8px; }
+.case-benefits ul { padding-left:0; list-style:none; }
+.case-benefits li { position:relative; padding-left:14px; }
+.case-benefits li::before {
+  content:""; position:absolute; top:15px; left:0; width:4px; height:4px;
+  border-radius:50%; background:var(--amber);
+}
+@media (max-width:780px) {
+  .wrap { width:calc(100% - 32px); }
+  .top { min-height:66px; padding-block:12px; }
+  .cc-landing-top__contacts { flex:1; justify-content:flex-end; flex-wrap:wrap; gap:8px 12px; }
+  .cc-landing-top__address { order:1; }
+  .content-section { margin-top:26px; }
+  .section-title { gap:12px; margin-bottom:18px; }
+  .section-title span { font-size:33px; }
+}
+@media (max-width:540px) {
+  .cc-landing-top__inner { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:8px; }
+  .cc-landing-top__contacts { display:contents; }
+  .cc-landing-top__address { white-space:normal!important; font-size:13px; }
+  .cc-landing-top__phone,.cc-landing-top__messengers { justify-self:end; }
+  .cc-landing-top__messengers { order:2; }
+}
 </style></head>
 <body>
-<header class="wrap top">
-<img class="logo" src="https://climatecity.pro/img/logo-1646515913.jpg" width="300" height="55" alt="ClimateCity">
-<a href="tel:+74956665646">+7 (495) 666-56-46</a>
+<header class="wrap top" aria-label="ClimateCity">
+  <div class="cc-landing-top__inner">
+    <img class="logo" src="https://climatecity.pro/img/logo-1646515913.jpg" width="300" height="55" alt="ClimateCity">
+    <div class="cc-landing-top__contacts">
+      <a class="cc-landing-top__address" href="https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A0%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%20%D0%B4.%2016%D0%BA3" target="_blank" rel="noopener">Москва, Ратная ул., 16к3</a>
+      <a class="cc-landing-top__phone" href="tel:+74956665646">+7 (495) 666-56-46</a>
+      <div class="cc-landing-top__messengers">
+        <a href="https://t.me/+79255063526" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram"><img src="https://climatecity.pro/img/tg-bl.svg" width="19" height="19" alt=""></a>
+        <a href="https://max.ru/u/f9LHodD0cOIRBIi4QownLeiqxQLrCFQw4GeMcaf7gTtz4Sf8Hdt9xBDxQQU" target="_blank" rel="noopener" aria-label="Написать в MAX" title="MAX"><img src="https://climatecity.pro/img/max_b.svg" width="19" height="19" alt=""></a>
+      </div>
+    </div>
+  </div>
 </header>
 <main class="wrap">
 <section class="hero" aria-labelledby="house-title">
