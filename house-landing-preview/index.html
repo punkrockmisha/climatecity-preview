@@ -64,6 +64,19 @@ footer { height:42px; }
   .service { gap:8px; }
   .steps { grid-template-columns:1fr; }
 }
+
+.house-cases { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.house-cases article,.planning-lead { border:1px solid var(--line); background:var(--panel); border-radius:10px; padding:clamp(18px,3vw,30px); }
+.house-cases h3,.planning-lead h3 { font-size:clamp(20px,2.4vw,27px); line-height:1.16; }
+.house-cases p,.planning-lead p { margin-top:12px; color:var(--soft); }
+.house-cases .case-system { color:var(--amber); font-weight:650; }
+.house-problems { border-top:1px solid var(--line); }
+.planning-lead { border-left:3px solid var(--amber); margin-bottom:14px; }
+.planning-lead p { max-width:76ch; }
+.planning-steps { grid-template-columns:repeat(3,minmax(0,1fr)); }
+@media(max-width:780px) {
+  .house-cases,.planning-steps { grid-template-columns:1fr; }
+}
 </style></head>
 <body>
 <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
@@ -81,41 +94,46 @@ footer { height:42px; }
 <div class="hero-copy">
 <p class="eyebrow">Вентиляция и кондиционирование домов</p>
 <h1 id="house-title">Дом — это экосистема инженерных решений, где должна быть продумана каждая деталь</h1>
-<p>Проектируем и монтируем системы под архитектуру дома. Учитываем, как используются комнаты, где нужна прохлада и где можно разместить оборудование и воздуховоды.</p>
+<p>Проектируем вентиляцию и кондиционирование вместе с архитектурой дома. Ещё до возведения стен продумываем, где разместить оборудование, как провести воздуховоды и где сохранить высоту потолков.</p>
 <a class="action" href="#contacts">Обсудить проект дома</a>
 </div>
 <img src="https://climatecity.pro/img/cms/kondicioneri-v-dome-msk.jpg" alt="Иллюстрация к проектированию климатической системы дома">
 </section>
-<section class="content-section" aria-labelledby="zones-title">
-<div class="section-title"><h2 id="zones-title">С чего начинается проект дома</h2><span aria-hidden="true">01</span></div>
-<div class="zones">
-<div class="zone-list" aria-label="Зоны дома">
-<button type="button" aria-pressed="true" aria-controls="zone-rooms" data-zone="zone-rooms">Спальни</button>
-<button type="button" aria-pressed="false" aria-controls="zone-living" data-zone="zone-living">Гостиная</button>
-<button type="button" aria-pressed="false" aria-controls="zone-wet" data-zone="zone-wet">Влажные зоны</button>
-<button type="button" aria-pressed="false" aria-controls="zone-equipment" data-zone="zone-equipment">Техническое помещение</button>
-</div>
-<div class="zone" id="zone-rooms"><h3>Воздухообмен с учётом ночного режима</h3><p>Рассчитываем подачу воздуха для спален. Подбираем места для решёток и оборудование с учётом требований к тишине ночью.</p></div>
-<div class="zone" id="zone-living" hidden><h3>Охлаждение гостиной с большим остеклением</h3><p>Учитываем площадь окон и ориентацию дома. По расчёту подбираем мощность и решаем, откуда подавать охлаждённый воздух.</p></div>
-<div class="zone" id="zone-wet" hidden><h3>Удаление влаги и запахов</h3><p>Учитываем режим работы вытяжки в санузлах и постирочной. Заранее согласовываем её с притоком в жилых помещениях.</p></div>
-<div class="zone" id="zone-equipment" hidden><h3>Место для установки и обслуживания</h3><p>Продумываем трассы между этажами и доступ к установке, фильтрам и обслуживаемым узлам.</p></div>
+<section class="content-section" aria-labelledby="cases-title">
+<div class="section-title"><h2 id="cases-title">Популярные кейсы для частного дома</h2><span aria-hidden="true">01</span></div>
+<div class="house-cases">
+<article><h3>Дом с отдельными спальнями</h3><p class="case-system">Рекуперация + мульти-сплит-система</p><p>Единая вентиляционная установка подаёт свежий воздух в жилые комнаты. Настенные кондиционеры позволяют включать охлаждение в отдельных помещениях.</p></article>
+<article><h3>Дом с панорамным остеклением</h3><p class="case-system">Рекуперация + зональное канальное кондиционирование</p><p>Для гостиной и спален рассчитываем охлаждение отдельно. Трассы и места для решёток согласовываем с архитектурой потолков.</p></article>
+<article><h3>Дом с несколькими этажами и разными зонами</h3><p class="case-system">Рекуперация + VRF + увлажнение по проекту</p><p>Подбираем охлаждение для разных помещений и типов внутренних блоков. Если требуется контроль влажности, предусматриваем увлажнение и согласовываем управление системами.</p></article>
 </div>
 </section>
-<section class="content-section" aria-labelledby="systems-title">
-<div class="section-title"><h2 id="systems-title">Какие системы закладываем в проект</h2><span aria-hidden="true">02</span></div>
-<div class="service"><h3>Приточно-вытяжная вентиляция с рекуперацией</h3><p>Организует подачу свежего воздуха в жилые комнаты и удаление отработанного из дома. Рекуператор возвращает часть тепла вытяжного воздуха.</p></div>
-<div class="service"><h3>Канальное кондиционирование по зонам</h3><p>Подбираем охлаждение отдельно для помещений с разной нагрузкой. Расположение внутренних блоков и решёток согласовываем с интерьером.</p></div>
-<div class="service"><h3>Увлажнение и управление</h3><p>Если в проекте нужна регулировка влажности, подбираем оборудование и согласовываем сценарии работы с вентиляцией и кондиционированием.</p></div>
+<section class="content-section" aria-labelledby="problems-title">
+<div class="section-title"><h2 id="problems-title">Какие задачи решаем</h2><span aria-hidden="true">02</span></div>
+<div class="house-problems">
+<article class="service"><h3>Душно в спальнях при закрытых окнах</h3><p>Рассчитываем приток по числу людей и режиму использования комнат. Закладываем вытяжку, чтобы воздух в доме обновлялся.</p></article>
+<article class="service"><h3>Гостиная перегревается на солнце</h3><p>Учитываем остекление и ориентацию дома. Подбираем охлаждение для гостиной отдельно от спален.</p></article>
+<article class="service"><h3>В санузлах и постирочной задерживается влага</h3><p>Предусматриваем вытяжку в этих помещениях и согласовываем её работу с притоком в жилых зонах.</p></article>
+<article class="service"><h3>Оборудование занимает место, которое уже запланировали под другое</h3><p>Заранее выделяем техническое помещение, место для шахт и доступ к оборудованию. Согласовываем, где воздуховоды пройдут без конфликта с балками и потолками.</p></article>
+</div>
+</section>
+<section class="content-section" aria-labelledby="planning-title">
+<div class="section-title"><h2 id="planning-title">Когда подключать инженера и дизайнера</h2><span aria-hidden="true">03</span></div>
+<div class="planning-lead"><h3>Лучшее время — когда есть эскиз планировки и стены ещё не возведены</h3><p>На этом этапе можно спроектировать дом под свои сценарии жизни. Вместе с архитектором определяем, где нужны высокие потолки, где можно разместить оборудование и как провести трассы между этажами.</p></div>
+<ol class="steps planning-steps">
+<li><strong>На эскизе</strong><p>Подключаем инженера, как только появляются планы этажей. Обсуждаем назначение комнат, место под оборудование и маршруты воздуховодов.</p></li>
+<li><strong>До возведения стен и перекрытий</strong><p>С архитектором и конструктором согласовываем техническое помещение, шахты, проходы и места для наружных блоков.</p></li>
+<li><strong>До утверждения проекта интерьера</strong><p>С дизайнером увязываем решётки, свет, потолки и мебель. Проверяем, как будет обеспечен доступ для обслуживания.</p></li>
+</ol>
 </section>
 <section class="content-section" aria-labelledby="work-title">
-<div class="section-title"><h2 id="work-title">Наши работы в частных домах</h2><span aria-hidden="true">03</span></div>
+<div class="section-title"><h2 id="work-title">Наши работы в частных домах</h2><span aria-hidden="true">04</span></div>
 <p class="gallery-intro">Фотографии из портфолио ClimateCity.</p>
 <div class="gallery"><img loading="lazy" src="https://climatecity.pro/img/cms/projects/houses/DSC_0002_10-min.jpg" alt="Фотография из портфолио частных домов 1">
 <img loading="lazy" src="https://climatecity.pro/img/cms/projects/houses/DSC_0013_3-min.jpg" alt="Фотография из портфолио частных домов 2">
 <img loading="lazy" src="https://climatecity.pro/img/cms/projects/houses/taunhaus-vyazemskoe-petra-vyazemskogo-ulica-1165122463-1-min.jpg" alt="Фотография из портфолио частных домов 3"></div>
 </section>
 <section class="content-section" aria-labelledby="steps-title">
-<div class="section-title"><h2 id="steps-title">От плана дома до запуска системы</h2><span aria-hidden="true">04</span></div>
+<div class="section-title"><h2 id="steps-title">От плана дома до запуска системы</h2><span aria-hidden="true">05</span></div>
 <ol class="steps">
 <li><strong>Изучаем объект</strong><p>Смотрим планировку, остекление и стадию строительства.</p></li>
 <li><strong>Проектируем</strong><p>Рассчитываем нагрузки, подбираем оборудование и согласовываем трассы.</p></li>
@@ -124,25 +142,16 @@ footer { height:42px; }
 </ol>
 </section>
 <section class="content-section" aria-labelledby="faq-title-house">
-<div class="section-title"><h2 id="faq-title-house">Частые вопросы</h2><span aria-hidden="true">05</span></div>
+<div class="section-title"><h2 id="faq-title-house">Частые вопросы</h2><span aria-hidden="true">06</span></div>
 <div class="faq">
 <details><summary>Когда лучше обратиться за проектом?</summary><p>Как только есть планы этажей. Тогда можно заранее выделить место для оборудования и согласовать трассы с архитектором.</p></details>
 <details><summary>Можно ли сделать систему в уже построенном доме?</summary><p>Посмотрим, где можно разместить оборудование и провести коммуникации. От этого зависит состав системы и объём работ.</p></details>
 </div>
 </section>
 <section class="content-section" id="contacts" aria-labelledby="contact-title-house">
-<div class="section-title"><h2 id="contact-title-house">Обсудим проект дома?</h2><span aria-hidden="true">06</span></div>
+<div class="section-title"><h2 id="contact-title-house">Обсудим проект дома?</h2><span aria-hidden="true">07</span></div>
 <div class="contact"><div><p>Расскажите о доме и его планировке.</p><p>Шоурум ClimateCity · Москва, Ратная ул., 16к3</p></div><a class="action" href="tel:+74956665646">+7 (495) 666-56-46</a></div>
 </section>
 </main><footer></footer>
-<script>
-const zoneButtons = [...document.querySelectorAll('[data-zone]')];
-zoneButtons.forEach(button => button.addEventListener('click', () => {
-  zoneButtons.forEach(item => {
-    const active = item === button;
-    item.setAttribute('aria-pressed', String(active));
-    document.getElementById(item.dataset.zone).hidden = !active;
-  });
-}));
-</script>
+
 </body></html>
