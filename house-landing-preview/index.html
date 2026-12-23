@@ -229,6 +229,17 @@ footer { height:42px; }
   .house-cases .case-area { justify-self:start; }
   .house-cases .case-benefits { align-self:stretch; margin-top:0; }
 }
+
+.house-cases .case-title-lines { font-size:clamp(19px,1.72vw,22px); line-height:1.2; }
+.house-cases .case-title-lines span,.house-cases .case-system-lines span { display:block; }
+.house-cases .case-system-lines { font-size:15px; line-height:1.5; }
+@media (min-width:1071px) and (max-width:1180px) {
+  .house-cases .case-title-lines {font-size:clamp(17px,1.58vw,19px);}
+  .house-cases .case-system-lines {font-size:13px;}
+}
+@media (max-width:780px) {
+  .house-cases .case-title-lines { font-size:22px; }
+}
 </style></head>
 <body>
 <header class="wrap top" aria-label="ClimateCity">
@@ -259,8 +270,8 @@ footer { height:42px; }
 <div class="house-cases">
 <article class="house-case">
   <p class="case-area">Для домов 80–120 м²</p>
-  <h3>Приточная вентиляционная установка</h3>
-  <p class="case-system">+ Мульти-сплит-система</p>
+  <h3 class="case-title-lines"><span>Приточная</span> <span>вентиляционная</span> <span>установка</span></h3>
+  <p class="case-system case-system-lines"><span>+ Мульти-сплит-</span> <span>система</span></p>
   <p class="case-equipment">Доступное и эффективное решение для вентиляции и кондиционирования небольшого загородного дома. Компактная приточная установка, принудительная вытяжка и мульти-сплит-система с 3–4 настенными блоками позволяют оптимизировать затраты на оборудование и монтаж климатической системы.</p>
   <div class="case-benefits">
     <h4>Преимущества</h4>
@@ -269,8 +280,8 @@ footer { height:42px; }
 </article>
 <article class="house-case">
   <p class="case-area">Для домов 120–180 м²</p>
-  <h3>Приточно-вытяжная установка с рекуперацией</h3>
-  <p class="case-system">+ Мульти-сплит с канальными блоками</p>
+  <h3 class="case-title-lines"><span>Приточно-</span> <span>вытяжная установка</span> <span>с рекуперацией</span></h3>
+  <p class="case-system case-system-lines"><span>+ Мульти-сплит с</span> <span>канальными блоками</span></p>
   <p class="case-equipment">С увеличением площади дома особое значение приобретают полноценный воздухообмен и энергоэффективность. Рекуперация снижает затраты на подготовку приточного воздуха, а мульти-сплит-система с канальными блоками позволяет сохранить архитектурную чистоту интерьера.</p>
   <div class="case-benefits">
     <h4>Преимущества</h4>
@@ -279,8 +290,8 @@ footer { height:42px; }
 </article>
 <article class="house-case">
   <p class="case-area">Для домов 180–250 м²</p>
-  <h3>ПВУ с роторным рекуператором</h3>
-  <p class="case-system">+ Канальное кондиционирование на базе Mini VRF</p>
+  <h3 class="case-title-lines"><span>ПВУ</span> <span>с роторным</span> <span>рекуператором</span></h3>
+  <p class="case-system case-system-lines"><span>+ Канальные блоки</span> <span>на базе Mini VRF</span></p>
   <p class="case-equipment">Для большого дома требуются более производительные системы. Роторный рекуператор и водяной нагреватель при наличии газового отопления позволяют оптимизировать эксплуатационные затраты. Канальное кондиционирование на базе Mini VRF обеспечивает требуемую мощность.</p>
   <div class="case-benefits">
     <h4>Преимущества</h4>
@@ -289,8 +300,8 @@ footer { height:42px; }
 </article>
 <article class="house-case">
   <p class="case-area">Для домов 250 м² и больше</p>
-  <h3>Приточно-вытяжная вентиляция</h3>
-  <p class="case-system">+ VRF-система + форсуночное увлажнение</p>
+  <h3 class="case-title-lines"><span>Вентиляция</span> <span>Кондиционирование</span> <span>Увлажнение</span></h3>
+  <p class="case-system case-system-lines"><span>+ VRF-система +</span> <span>форсуночное увлажнение</span></p>
   <p class="case-equipment">Комплексное климатическое решение объединяет несколько инженерных систем в единую экосистему. Приточно-вытяжная вентиляция с рекуперацией и секцией охлаждения, форсуночное увлажнение и канальное кондиционирование на базе VRF управляют основными параметрами микроклимата.</p>
   <div class="case-benefits">
     <h4>Преимущества</h4>
