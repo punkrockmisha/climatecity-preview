@@ -187,7 +187,7 @@ footer { height:42px; }
 }
 .house-problem-card h3 {
   padding:19px 18px 0;
-  font-size:clamp(20px,2vw,24px);
+  font-size:clamp(17px,1.8vw,22px);
   line-height:1.16;
   letter-spacing:-.02em;
 }
@@ -217,7 +217,9 @@ footer { height:42px; }
   .house-problem-card:nth-child(n+2) { margin-top:12px; }
 }
 
-.problem-photo-credits { margin-top:8px; color:var(--soft); font-size:11px; }
+@media (min-width:981px) and (max-width:1100px) {
+  .house-problem-card p { font-size:15px; }
+}
 .house-problem-card p { margin:0; }
 
 .house-case-interior { margin-top:16px; padding:20px 24px; border:1px solid var(--line); border-left:3px solid var(--amber); border-radius:8px; background:var(--panel); }
@@ -322,30 +324,29 @@ footer { height:42px; }
 <div class="house-case-interior"><h3>Климатические системы — неотъемлемая часть современного интерьера</h3><p>Поддержание оптимальных параметров температуры и влажности важно для здоровья, премиального уровня комфорта и сохранения первоначального качества дорогостоящих отделочных материалов и предметов интерьера.</p></div>
 </section>
 <section class="content-section" aria-labelledby="problems-title">
-<div class="section-title"><h2 id="problems-title">Какие задачи решает вентиляция в частном доме</h2><span aria-hidden="true">02</span></div>
+<div class="section-title"><h2 id="problems-title">Что происходит в доме без вентиляции</h2><span aria-hidden="true">02</span></div>
 <div class="house-problem-grid">
 <article class="house-problem-card">
   <h3>Конденсат на окнах</h3>
-  <p>Организованный воздухообмен удаляет избыток влаги из дома. Это снижает вероятность запотевания окон и регулярного намокания откосов.</p>
+  <p>Избыток влаги оседает на холодных стёклах. От регулярного запотевания сыреют откосы и отслаивается краска.</p>
   <img src="https://climatecity.pro/img/cms/center_cropped_3.jpg" alt="Конденсат на оконном стекле"  width="560" height="360" loading="lazy">
 </article>
 <article class="house-problem-card">
-  <h3>Риск появления плесени</h3>
-  <p>Контроль влажности и циркуляция воздуха сокращают время, в течение которого поверхности остаются сырыми. Так снижается риск появления плесени в углах и за мебелью.</p>
+  <h3>Появление плесени</h3>
+  <p>За мебелью и плотными шторами поверхности дольше остаются сырыми. В таких местах развивается плесень.</p>
   <img src="https://climatecity.pro/img/cms/center_cropped_1.jpg" alt="Плесень в углу помещения"  width="560" height="360" loading="lazy">
 </article>
 <article class="house-problem-card">
-  <h3>Рост CO₂ в спальнях</h3>
-  <p>Постоянный приток и вытяжка помогают сдерживать рост концентрации CO₂ в течение ночи. Воздух в спальнях обновляется при закрытых окнах.</p>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Bedroom_window_(Unsplash).jpg" alt="Спальня с закрытым окном" title="Фото: Viktoria Hall-Waldhauser, CC0" width="560" height="360" loading="lazy">
+  <h3>Рост CO₂ в спальне</h3>
+  <p>За ночь в закрытой спальне может вырасти уровень CO₂. Постоянный приток и вытяжка помогают сдерживать его рост.</p>
+  <img src="bedroom-co2.jpg" alt="Женщина в серой пижаме сидит на кровати и держится за голову" width="560" height="360" loading="lazy">
 </article>
 <article class="house-problem-card">
-  <h3>Сквозняки и потери тепла</h3>
-  <p>Вентиляция сокращает потребность в проветривании через окна зимой. В системах с рекуперацией часть тепла удаляемого воздуха используется для подогрева приточного.</p>
+  <h3>Риски проветривания</h3>
+  <p>Зимой через открытые окна уходит тепло. Сквозняки охлаждают комнаты и создают дискомфорт.</p>
   <img src="https://www.berghaus-schroecken.at/files/berghaus-schroecken/bilder/bergwelt/winter/blick-aus-dem-fenster-winter.jpg" alt="Открытое окно с видом на зимний лес"  width="560" height="360" loading="lazy">
 </article>
 </div>
-<p class="problem-photo-credits">Фото спальни: <a href="https://commons.wikimedia.org/wiki/File:Bedroom_window_(Unsplash).jpg">Viktoria Hall-Waldhauser</a>, CC0. Фото кадрировано для макета.</p>
 </section>
 <section class="content-section" aria-labelledby="planning-title">
 <div class="section-title"><h2 id="planning-title">Когда подключать инженера и дизайнера</h2><span aria-hidden="true">03</span></div>
