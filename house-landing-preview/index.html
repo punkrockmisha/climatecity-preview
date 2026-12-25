@@ -70,15 +70,14 @@ footer { height:42px; }
   .house-cases { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
 .house-cases article,.planning-lead { border:1px solid var(--line); background:var(--panel); border-radius:10px; padding:clamp(18px,3vw,30px); }
-.house-cases h3,.planning-lead h3 { font-size:clamp(20px,2.4vw,27px); line-height:1.16; }
-.house-cases p,.planning-lead p { margin-top:12px; color:var(--soft); }
+.house-cases h3 { font-size:clamp(20px,2.4vw,27px); line-height:1.16; }
+.house-cases p { margin-top:12px; color:var(--soft); }
 .house-cases .case-system { color:var(--amber); font-weight:650; }
 .house-problems { border-top:1px solid var(--line); }
 .planning-lead { border-left:3px solid var(--amber); margin-bottom:14px; }
-.planning-lead p { max-width:76ch; }
-.planning-steps { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.planning-lead p { margin:0; max-width:76ch; color:var(--soft); }
 @media(max-width:780px) {
-  .house-cases,.planning-steps { grid-template-columns:1fr; }
+  .house-cases { grid-template-columns:1fr; }
 }
 
 .house-case { display:flex; flex-direction:column; }
@@ -279,7 +278,7 @@ footer { height:42px; }
 <img src="house-hero-clear-day.jpg" alt="Гостиная загородного дома с двухщелевым потолочным диффузором над окном">
 </section>
 <section class="content-section" aria-labelledby="cases-title">
-<div class="section-title"><h2 id="cases-title">Популярные кейсы для частного дома</h2><span aria-hidden="true">01</span></div>
+<div class="section-title"><h2 id="cases-title">Климатические решения для домов разной площади</h2><span aria-hidden="true">01</span></div>
 <div class="house-cases">
 <article class="house-case">
   <p class="case-area">Для домов 80–120 м²</p>
@@ -351,12 +350,13 @@ footer { height:42px; }
 </div>
 </section>
 <section class="content-section" aria-labelledby="planning-title">
-<div class="section-title"><h2 id="planning-title">Когда подключать инженера и дизайнера</h2><span aria-hidden="true">03</span></div>
-<div class="planning-lead"><h3>Лучшее время — когда есть эскиз планировки и стены ещё не возведены</h3><p>На этом этапе можно спроектировать дом под свои сценарии жизни. Вместе с архитектором определяем, где нужны высокие потолки, где можно разместить оборудование и как провести трассы между этажами.</p></div>
-<ol class="steps planning-steps">
-<li><strong>На эскизе</strong><p>Подключаем инженера, как только появляются планы этажей. Обсуждаем назначение комнат, место под оборудование и маршруты воздуховодов.</p></li>
-<li><strong>До возведения стен и перекрытий</strong><p>С архитектором и конструктором согласовываем техническое помещение, шахты, проходы и места для наружных блоков.</p></li>
-<li><strong>До утверждения проекта интерьера</strong><p>С дизайнером увязываем решётки, свет, потолки и мебель. Проверяем, как будет обеспечен доступ для обслуживания.</p></li>
+<div class="section-title"><h2 id="planning-title">От планировки дома до запуска системы</h2><span aria-hidden="true">03</span></div>
+<div class="planning-lead"><p>Проектировщиков вентиляции и кондиционирования лучше подключать, когда уже есть эскиз планировки. До возведения стен вместе с архитектором определяем места для оборудования, шахт и проходов. До утверждения проекта интерьера согласовываем с дизайнером расположение решёток относительно света и мебели, а также необходимую высоту потолков.</p></div>
+<ol class="steps">
+<li><strong>Изучаем объект</strong><p>Смотрим планировку, остекление и назначение помещений. Уточняем, на каком этапе находится строительство.</p></li>
+<li><strong>Проектируем и согласовываем</strong><p>Рассчитываем воздухообмен и нагрузки на охлаждение, подбираем оборудование и согласовываем трассы с архитектором и дизайнером.</p></li>
+<li><strong>Монтируем</strong><p>Увязываем прокладку коммуникаций и установку оборудования с графиком строительных и отделочных работ.</p></li>
+<li><strong>Запускаем систему</strong><p>Проверяем работу оборудования, настраиваем режимы и показываем, как ими пользоваться.</p></li>
 </ol>
 </section>
 <section class="content-section" aria-labelledby="work-title">
@@ -366,24 +366,15 @@ footer { height:42px; }
 <img loading="lazy" src="https://climatecity.pro/img/cms/projects/houses/DSC_0013_3-min.jpg" alt="Фотография из портфолио частных домов 2">
 <img loading="lazy" src="https://climatecity.pro/img/cms/projects/houses/taunhaus-vyazemskoe-petra-vyazemskogo-ulica-1165122463-1-min.jpg" alt="Фотография из портфолио частных домов 3"></div>
 </section>
-<section class="content-section" aria-labelledby="steps-title">
-<div class="section-title"><h2 id="steps-title">От плана дома до запуска системы</h2><span aria-hidden="true">05</span></div>
-<ol class="steps">
-<li><strong>Изучаем объект</strong><p>Смотрим планировку, остекление и стадию строительства.</p></li>
-<li><strong>Проектируем</strong><p>Рассчитываем нагрузки, подбираем оборудование и согласовываем трассы.</p></li>
-<li><strong>Монтируем</strong><p>Увязываем работы с графиком строительства и отделки.</p></li>
-<li><strong>Запускаем</strong><p>Настраиваем оборудование и показываем, как им пользоваться.</p></li>
-</ol>
-</section>
 <section class="content-section" aria-labelledby="faq-title-house">
-<div class="section-title"><h2 id="faq-title-house">Частые вопросы</h2><span aria-hidden="true">06</span></div>
+<div class="section-title"><h2 id="faq-title-house">Частые вопросы</h2><span aria-hidden="true">05</span></div>
 <div class="faq">
 <details><summary>Когда лучше обратиться за проектом?</summary><p>Как только есть планы этажей. Тогда можно заранее выделить место для оборудования и согласовать трассы с архитектором.</p></details>
 <details><summary>Можно ли сделать систему в уже построенном доме?</summary><p>Посмотрим, где можно разместить оборудование и провести коммуникации. От этого зависит состав системы и объём работ.</p></details>
 </div>
 </section>
 <section class="content-section" id="contacts" aria-labelledby="contact-title-house">
-<div class="section-title"><h2 id="contact-title-house">Обсудим проект дома?</h2><span aria-hidden="true">07</span></div>
+<div class="section-title"><h2 id="contact-title-house">Обсудим проект дома?</h2><span aria-hidden="true">06</span></div>
 <div class="contact"><div><p>Расскажите о доме и его планировке.</p><p>Шоурум ClimateCity · Москва, Ратная ул., 16к3</p></div><a class="action" href="tel:+74956665646">+7 (495) 666-56-46</a></div>
 </section>
 </main><footer></footer>
