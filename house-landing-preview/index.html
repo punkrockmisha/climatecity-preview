@@ -76,6 +76,22 @@ footer { height:42px; }
 .house-problems { border-top:1px solid var(--line); }
 .planning-lead { border-left:3px solid var(--amber); margin-bottom:14px; }
 .planning-lead p { margin:0; max-width:76ch; color:var(--soft); }
+.planning-note { display:grid; grid-template-columns:auto minmax(0,1fr); gap:12px; }
+.planning-note-icon { display:grid; place-items:center; width:27px; height:27px; border-radius:50%; background:#fae8d5; color:var(--amber); font-weight:750; }
+.planning-note strong { display:block; font-size:clamp(17px,2vw,21px); line-height:1.35; }
+.planning-note p { margin-top:8px; }
+.planning-contact { margin-top:18px; padding-top:16px; border-top:1px solid var(--line); }
+#planning-options { margin:0; padding:0; border:0; min-width:0; }
+#planning-options legend { padding:0; margin-bottom:8px; font-weight:650; }
+.planning-options,.planning-messengers { display:flex; flex-wrap:wrap; gap:8px; }
+.planning-options label,.planning-messengers a,#planning-copy { display:inline-flex; align-items:center; gap:8px; min-height:42px; padding:6px 12px; border:1px solid var(--line); border-radius:8px; background:white; color:var(--text); font:inherit; }
+.planning-options label,#planning-copy { cursor:pointer; }
+.planning-options input { margin:0; accent-color:var(--amber); }
+.planning-options label:has(input:checked),.planning-messengers a:hover,#planning-copy:hover { border-color:var(--amber); }
+.planning-messengers { margin-top:12px; }
+#planning-message { margin-top:12px; }
+#planning-draft { display:block; width:100%; max-width:56ch; box-sizing:border-box; margin:4px 0 8px; padding:8px; border:1px solid var(--line); border-radius:6px; background:white; color:var(--text); font:inherit; }
+#planning-copy-status { margin-inline-start:6px; }
 @media(max-width:780px) {
   .house-cases { grid-template-columns:1fr; }
 }
@@ -351,7 +367,34 @@ footer { height:42px; }
 </section>
 <section class="content-section" aria-labelledby="planning-title">
 <div class="section-title"><h2 id="planning-title">Когда начинать проектирование?</h2><span aria-hidden="true">03</span></div>
-<div class="planning-lead"><p>Проектирование вентиляции и кондиционирования лучше начинать на стадии эскизной планировки. До возведения стен согласовываем с архитектором размещение оборудования и трасс, а с дизайнером — расположение решёток и высоту потолков.</p></div>
+<div class="planning-lead">
+  <div class="planning-note">
+    <span class="planning-note-icon" aria-hidden="true">!</span>
+    <div>
+      <strong>Вентиляцию и кондиционирование лучше проектировать на стадии эскизной планировки.</strong>
+      <p>До возведения стен согласовываем с архитектором размещение оборудования и трасс, а с дизайнером — расположение решёток и высоту потолков.</p>
+    </div>
+  </div>
+  <div class="planning-contact">
+    <fieldset id="planning-options" hidden>
+      <legend>На какой стадии планировка дома?</legend>
+      <div class="planning-options">
+        <label><input type="radio" name="planning-stage" value="Планировка в работе"> Планировка в работе</label>
+        <label><input type="radio" name="planning-stage" value="Планировка уже согласована"> Планировка уже согласована</label>
+      </div>
+    </fieldset>
+    <div id="planning-message" hidden>
+      <label for="planning-draft">Черновик сообщения</label>
+      <textarea id="planning-draft" rows="3" readonly></textarea>
+      <button id="planning-copy" type="button">Скопировать сообщение</button>
+      <span id="planning-copy-status" role="status"></span>
+    </div>
+    <div class="planning-messengers">
+      <a href="https://t.me/+79255063526" target="_blank" rel="noopener" aria-label="Написать в Telegram"><img src="https://climatecity.pro/img/tg-bl.svg" width="19" height="19" alt="">Telegram</a>
+      <a href="https://max.ru/u/f9LHodD0cOIRBIi4QownLeiqxQLrCFQw4GeMcaf7gTtz4Sf8Hdt9xBDxQQU" target="_blank" rel="noopener" aria-label="Написать в MAX"><img src="https://climatecity.pro/img/max_b.svg" width="19" height="19" alt="">MAX</a>
+    </div>
+  </div>
+</div>
 <ol class="steps">
 <li><strong>Изучаем объект</strong><p>Учитываем планировку, остекление и назначение помещений.</p></li>
 <li><strong>Проектируем</strong><p>Рассчитываем воздухообмен и нагрузки на охлаждение, подбираем оборудование.</p></li>
@@ -379,4 +422,27 @@ footer { height:42px; }
 </section>
 </main><footer></footer>
 
+<script>
+  const planningOptions = document.getElementById('planning-options');
+  const planningMessage = document.getElementById('planning-message');
+  const planningDraft = document.getElementById('planning-draft');
+  const planningStatus = document.getElementById('planning-copy-status');
+
+  planningOptions.addEventListener('change', (event) => {
+    planningDraft.value = 'Здравствуйте! ' + event.target.value + '. Хотим обсудить вентиляцию и кондиционирование загородного дома.';
+    planningStatus.textContent = '';
+    planningMessage.hidden = false;
+  });
+  document.getElementById('planning-copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(planningDraft.value);
+      planningStatus.textContent = 'Сообщение скопировано.';
+    } catch {
+      planningDraft.focus();
+      planningDraft.select();
+      planningStatus.textContent = 'Скопируйте выделенный текст.';
+    }
+  });
+  planningOptions.hidden = false;
+</script>
 </body></html>
